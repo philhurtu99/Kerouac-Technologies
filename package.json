@@ -22,5 +22,8 @@
     "@vitejs/plugin-react": "^6.1.2",
     "vite": "^8.3.4",
     "wrangler": "^4.151.2"
+  },
+  "overrides": {
+    "ws": "^8.23.1"
   }
 }
