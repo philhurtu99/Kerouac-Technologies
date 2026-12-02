@@ -119,3 +119,33 @@ export const steps = [
 
 // Utilisé par la page Agences.
 export const skills = ['React', 'TypeScript', 'Node.js', 'Python', 'C#', '.NET', 'FastAPI', 'PostgreSQL', 'WordPress', 'Linux', 'Docker', 'Cloudflare']
+
+// Page /liens : tous les liens de Philippe, pour les bios et les signatures.
+// Une entrée sans href n’est pas affichée (à remplir quand l’adresse est connue).
+export const linkGroups = [
+  {
+    title: 'Kerouac Technologies',
+    links: [
+      { icon: 'web', label: 'Site Kerouac Technologies', note: 'kerouactechnologies.ca', href: 'https://kerouactechnologies.ca/' },
+      { icon: 'message', label: 'M’écrire', note: 'contact@kerouactechnologies.ca', href: 'mailto:contact@kerouactechnologies.ca' }
+    ]
+  },
+  {
+    title: 'Kerouac Productions',
+    links: [
+      { icon: 'music', label: 'Studio Kerouac Productions', note: 'kerouacproductions.studio', href: 'https://kerouacproductions.studio/' },
+      { icon: 'plugin', label: 'Bayan Accordion', note: 'Plugin d’accordéon', href: 'https://kerouacproductions.studio/plugins/bayan-accordion' },
+      { icon: 'tools', label: 'Outils gratuits', note: 'Workflow Mixbus, Lazy Music…', href: 'https://kerouacproductions.studio/tools' }
+    ]
+  },
+  {
+    title: 'Réseaux',
+    links: [
+      { icon: 'briefcase', label: 'LinkedIn', note: 'Philippe Clément', href: 'https://www.linkedin.com/in/philippe-cl%C3%A9ment-864841338' },
+      { icon: 'code', label: 'GitHub', note: 'philhurtu99', href: 'https://github.com/philhurtu99' },
+      { icon: 'people', label: 'Facebook', note: 'Kerouac Productions', href: 'https://www.facebook.com/profile.php?id=100065746890723' },
+      { icon: 'people', label: 'Facebook · Maeskyyrn', note: 'Page du groupe', href: 'https://www.facebook.com/MaeskyyrnOfficial/' },
+      { icon: 'camera', label: 'Instagram', note: 'Kerouac Productions', href: '' }
+    ]
+  }
+]

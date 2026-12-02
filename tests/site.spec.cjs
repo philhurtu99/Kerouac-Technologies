@@ -75,3 +75,14 @@ test('site loads no third-party resources', async ({ page }) => {
   await page.waitForLoadState('networkidle')
   expect(external).toEqual([])
 })
+
+test('links page lists every public link without sideways scroll', async ({ page }) => {
+  await page.goto('/liens')
+  await expect(page).toHaveTitle(/Liens/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Philippe Clément')
+  for (const name of ['LinkedIn', 'GitHub', 'Studio Kerouac Productions', 'Outils gratuits']) {
+    await expect(page.getByRole('link', { name: new RegExp(name) })).toBeVisible()
+  }
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+  expect(overflow).toBeLessThanOrEqual(0)
+})
