@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { ArrowUpRight } from 'lucide-react'
-import { linkGroups } from './content.js'
+import { links } from './content.js'
 import { Icon } from './visuals.jsx'
 
 export default function Liens() {
@@ -17,29 +17,20 @@ export default function Liens() {
           <p>Développeur logiciel · Kerouac Technologies et Kerouac Productions</p>
         </header>
 
-        {linkGroups.map((group) => {
-          const links = group.links.filter((link) => link.href)
-          if (!links.length) return null
-          return (
-            <section className="links-group" key={group.title} aria-labelledby={`g-${group.title}`}>
-              <h2 id={`g-${group.title}`}>{group.title}</h2>
-              <ul>
-                {links.map((link) => (
-                  <li key={link.label}>
-                    <a className="link-row" href={link.href} rel={link.href.startsWith('http') ? 'noopener' : undefined}>
-                      <span className="link-icon"><Icon name={link.icon} size={20} /></span>
-                      <span className="link-text">
-                        <strong>{link.label}</strong>
-                        <small>{link.note}</small>
-                      </span>
-                      <ArrowUpRight size={18} aria-hidden="true" />
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )
-        })}
+        <ul className="links-list">
+          {links.map((link) => (
+            <li key={link.label}>
+              <a className="link-row" href={link.href} rel="noopener">
+                <span className="link-icon"><Icon name={link.icon} size={20} /></span>
+                <span className="link-text">
+                  <strong>{link.label}</strong>
+                  <small>{link.note}</small>
+                </span>
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
 
         <p className="links-foot"><a href="/">kerouactechnologies.ca</a></p>
       </div>

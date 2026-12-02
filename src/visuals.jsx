@@ -2,7 +2,6 @@ import {
   AudioLines,
   Briefcase,
   Bug,
-  Camera,
   Building2,
   Calculator,
   ClipboardCheck,
@@ -17,12 +16,10 @@ import {
   MessageSquare,
   MonitorSmartphone,
   Plug,
-  Puzzle,
   Server,
   Store,
   Tag,
   User,
-  Users,
   Workflow,
   Wrench
 } from 'lucide-react'
@@ -50,10 +47,7 @@ const icons = {
   tools: Wrench,
   clock: Clock,
   music: AudioLines,
-  plugin: Puzzle,
   briefcase: Briefcase,
-  people: Users,
-  camera: Camera,
   code: Code
 }
 
