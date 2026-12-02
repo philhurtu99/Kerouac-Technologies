@@ -127,7 +127,7 @@ export const linkGroups = [
     title: 'Technologies',
     links: [
       { icon: 'web', label: 'Kerouac Technologies', note: 'Développement web, automatisation et soutien informatique', domain: 'kerouactechnologies.ca', href: 'https://kerouactechnologies.ca/', preview: '/images/kerouac-technologies.webp' },
-      { icon: 'briefcase', label: 'LinkedIn', note: 'Philippe Clément', href: 'https://www.linkedin.com/in/philippe-cl%C3%A9ment-864841338' },
+      { icon: 'briefcase', label: 'LinkedIn', note: 'Philippe Clément', href: 'https://www.linkedin.com/in/philippeclementdev' },
       { icon: 'code', label: 'GitHub', note: 'philhurtu99', href: 'https://github.com/philhurtu99' }
     ]
   },
