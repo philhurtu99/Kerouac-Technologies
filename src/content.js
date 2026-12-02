@@ -119,3 +119,36 @@ export const steps = [
 
 // Utilisé par la page Agences.
 export const skills = ['React', 'TypeScript', 'Node.js', 'Python', 'C#', '.NET', 'FastAPI', 'PostgreSQL', 'WordPress', 'Linux', 'Docker', 'Cloudflare']
+
+// Page /liens : mes liens, par section, pour les bios et les signatures.
+// Une entrée avec preview s’affiche en carte (image ou tuile); sans preview, en ligne compacte.
+export const linkGroups = [
+  {
+    title: 'Technologies',
+    links: [
+      { icon: 'web', label: 'Kerouac Technologies', note: 'Développement web, automatisation et soutien informatique', domain: 'kerouactechnologies.ca', href: 'https://kerouactechnologies.ca/', preview: '/images/kerouac-technologies.webp' },
+      { icon: 'briefcase', label: 'LinkedIn', note: 'Philippe Clément', href: 'https://www.linkedin.com/in/philippeclementdev' },
+      { icon: 'code', label: 'GitHub', note: 'philhurtu99', href: 'https://github.com/philhurtu99' }
+    ]
+  },
+  {
+    title: 'Productions',
+    links: [
+      { icon: 'music', label: 'Kerouac Productions', note: 'Studio d’enregistrement, mix et mastering', domain: 'kerouacproductions.studio', href: 'https://kerouacproductions.studio/', preview: '/images/kerouac-productions.webp' },
+      { icon: 'people', label: 'Facebook', note: 'Kerouac Productions', href: 'https://www.facebook.com/profile.php?id=100065746890723' }
+    ]
+  },
+  {
+    title: 'Musique',
+    links: [
+      { icon: 'music', label: 'Maeskyyrn', note: 'Mon groupe, sur Facebook', domain: 'facebook.com/MaeskyyrnOfficial', href: 'https://www.facebook.com/MaeskyyrnOfficial/', preview: 'tile' }
+    ]
+  },
+  {
+    title: 'Outils',
+    links: [
+      { icon: 'plugin', label: 'Bayan Accordion', note: 'Plugin d’accordéon chromatique', domain: 'kerouacproductions.studio', href: 'https://kerouacproductions.studio/plugins/bayan-accordion', preview: '/images/bayan-accordion.webp' },
+      { icon: 'tools', label: 'Outils gratuits', note: 'Workflow Mixbus, Lazy Music, thème Dark Studio', domain: 'kerouacproductions.studio/tools', href: 'https://kerouacproductions.studio/tools', preview: '/images/lazy-music.webp' }
+    ]
+  }
+]

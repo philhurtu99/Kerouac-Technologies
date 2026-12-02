@@ -4,6 +4,7 @@ import { about, contact, packages, problems, projects, promises, services, steps
 import { HeroVisual, Icon, ProjectVisual } from './visuals.jsx'
 import Agences from './Agences.jsx'
 import Confidentialite from './Confidentialite.jsx'
+import Liens from './Liens.jsx'
 
 const nav = [
   { href: '/#services', label: 'Services' },
@@ -332,6 +333,7 @@ function Footer() {
 
 export default function App() {
   const path = window.location.pathname.replace(/\/+$/, '')
+  if (path === '/liens') return <Liens />
   return (
     <>
       <a className="skip" href="#contenu">Aller au contenu</a>

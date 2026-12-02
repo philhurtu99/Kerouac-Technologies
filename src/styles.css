@@ -1434,3 +1434,248 @@ a {
 .plan-grid + .fine {
   margin-top: 20px;
 }
+
+/* Page /liens */
+
+.links-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 420px at 50% -120px, rgba(61, 220, 151, 0.14), transparent 70%),
+    var(--navy);
+  color: #fff;
+  padding: 56px 16px 40px;
+}
+
+.links-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.links-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.links-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--signal);
+  margin-bottom: 16px;
+}
+
+.links-head h1 {
+  font-size: 1.9rem;
+}
+
+.links-head p {
+  margin-top: 6px;
+  color: #b8c2d3;
+  font-size: 0.98rem;
+}
+
+.links-group + .links-group {
+  margin-top: 36px;
+}
+
+.links-group h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 500 0.78rem var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--signal);
+  margin-bottom: 14px;
+}
+
+.links-group h2::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: #24364f;
+}
+
+.link-cards,
+.link-rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.link-rows {
+  margin-top: 12px;
+}
+
+@media (min-width: 640px) {
+  .link-cards.two,
+  .link-rows.two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.link-card,
+.link-row {
+  border-radius: var(--radius);
+  background: var(--navy-2);
+  border: 1px solid #24364f;
+  text-decoration: none;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.link-card:hover,
+.link-card:focus-visible,
+.link-row:hover,
+.link-row:focus-visible {
+  border-color: var(--signal);
+  transform: translateY(-2px);
+}
+
+.link-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.link-preview {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #0a1422;
+  border-bottom: 1px solid #24364f;
+  overflow: hidden;
+}
+
+@media (min-width: 640px) {
+  .link-cards:not(.two) .link-card {
+    flex-direction: row;
+    min-height: 200px;
+  }
+
+  .link-cards:not(.two) .link-preview {
+    flex: 0 0 52%;
+    aspect-ratio: auto;
+    border-bottom: 0;
+    border-right: 1px solid #24364f;
+  }
+
+  .link-cards:not(.two) .link-card-body {
+    flex: 1;
+    align-content: center;
+    padding: 20px 22px;
+  }
+}
+
+.link-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.link-card:hover .link-preview img {
+  transform: scale(1.03);
+}
+
+.link-tile {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 10px;
+  color: var(--signal);
+  background:
+    repeating-linear-gradient(90deg, rgba(61, 220, 151, 0.07) 0 2px, transparent 2px 14px),
+    linear-gradient(135deg, #13243a, #0a1422);
+}
+
+.link-tile em {
+  font: 700 clamp(1.4rem, 4vw, 1.9rem) var(--font-display);
+  font-style: normal;
+  letter-spacing: 0.04em;
+  color: #fff;
+}
+
+.link-card-body {
+  display: grid;
+  gap: 2px;
+  padding: 14px 16px 16px;
+}
+
+.link-card-body strong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font: 600 1.1rem var(--font-display);
+}
+
+.link-card-body strong svg {
+  flex: none;
+  color: #7f8ca3;
+}
+
+.link-card-body span {
+  color: #b8c2d3;
+  font-size: 0.92rem;
+}
+
+.link-card-body small {
+  margin-top: 4px;
+  font: 0.78rem var(--font-mono);
+  color: var(--signal);
+}
+
+.link-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+}
+
+.link-row > svg {
+  flex: none;
+  color: #7f8ca3;
+}
+
+.link-icon {
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: rgba(61, 220, 151, 0.12);
+  color: var(--signal);
+}
+
+.link-text {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+}
+
+.link-text strong {
+  font-weight: 600;
+}
+
+.link-text small {
+  color: #9aa6ba;
+  font-size: 0.86rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.links-foot {
+  margin-top: 44px;
+  text-align: center;
+  font: 0.85rem var(--font-mono);
+  color: #7f8ca3;
+}

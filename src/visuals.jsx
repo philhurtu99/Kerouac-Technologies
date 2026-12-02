@@ -1,4 +1,6 @@
 import {
+  AudioLines,
+  Briefcase,
   Bug,
   Building2,
   Calculator,
@@ -14,10 +16,12 @@ import {
   MessageSquare,
   MonitorSmartphone,
   Plug,
+  Puzzle,
   Server,
   Store,
   Tag,
   User,
+  Users,
   Workflow,
   Wrench
 } from 'lucide-react'
@@ -43,7 +47,12 @@ const icons = {
   lock: Lock,
   tag: Tag,
   tools: Wrench,
-  clock: Clock
+  clock: Clock,
+  music: AudioLines,
+  briefcase: Briefcase,
+  code: Code,
+  plugin: Puzzle,
+  people: Users
 }
 
 export function Icon({ name, size = 24 }) {

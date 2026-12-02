@@ -75,3 +75,17 @@ test('site loads no third-party resources', async ({ page }) => {
   await page.waitForLoadState('networkidle')
   expect(external).toEqual([])
 })
+
+test('links page groups links by section without sideways scroll', async ({ page }) => {
+  await page.goto('/liens')
+  await expect(page).toHaveTitle(/Liens/)
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Philippe Clément')
+  for (const name of ['Kerouac Technologies', 'LinkedIn', 'GitHub', 'Kerouac Productions', 'Maeskyyrn', 'Bayan Accordion']) {
+    await expect(page.getByRole('link', { name: new RegExp(name) }).first()).toBeVisible()
+  }
+  for (const title of ['Technologies', 'Productions', 'Musique', 'Outils']) {
+    await expect(page.getByRole('heading', { level: 2, name: title })).toBeVisible()
+  }
+  const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+  expect(overflow).toBeLessThanOrEqual(0)
+})
