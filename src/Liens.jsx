@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { ArrowUpRight } from 'lucide-react'
-import { linkGroups } from './content.js'
+import { linkGroups, profileLinks } from './content.js'
 import { Icon } from './visuals.jsx'
 
 function LinkCard({ link }) {
@@ -51,6 +51,21 @@ export default function Liens() {
           <h1>Philippe Clément</h1>
           <p>Développeur logiciel · Kerouac Technologies et Kerouac Productions</p>
         </header>
+
+        <ul className="profile-links">
+          {profileLinks.map((link) => (
+            <li key={link.label}>
+              <a className="profile-link" href={link.href} rel="noopener">
+                <Icon name={link.icon} size={24} />
+                <span>
+                  <strong>{link.label}</strong>
+                  <small>{link.handle}</small>
+                </span>
+                <ArrowUpRight size={18} aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
 
         {linkGroups.map((group) => {
           const cards = group.links.filter((link) => link.preview)

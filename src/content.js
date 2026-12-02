@@ -122,13 +122,17 @@ export const skills = ['React', 'TypeScript', 'Node.js', 'Python', 'C#', '.NET',
 
 // Page /liens : mes liens, par section, pour les bios et les signatures.
 // Une entrée avec preview s’affiche en carte (image ou tuile); sans preview, en ligne compacte.
+// Profils mis en évidence sous le nom, en gros boutons.
+export const profileLinks = [
+  { icon: 'briefcase', label: 'LinkedIn', handle: 'philippeclementdev', href: 'https://www.linkedin.com/in/philippeclementdev' },
+  { icon: 'code', label: 'GitHub', handle: 'philhurtu99', href: 'https://github.com/philhurtu99' }
+]
+
 export const linkGroups = [
   {
     title: 'Technologies',
     links: [
-      { icon: 'web', label: 'Kerouac Technologies', note: 'Développement web, automatisation et soutien informatique', domain: 'kerouactechnologies.ca', href: 'https://kerouactechnologies.ca/', preview: '/images/kerouac-technologies.webp' },
-      { icon: 'briefcase', label: 'LinkedIn', note: 'Philippe Clément', href: 'https://www.linkedin.com/in/philippeclementdev' },
-      { icon: 'code', label: 'GitHub', note: 'philhurtu99', href: 'https://github.com/philhurtu99' }
+      { icon: 'web', label: 'Kerouac Technologies', note: 'Développement web, automatisation et soutien informatique', domain: 'kerouactechnologies.ca', href: 'https://kerouactechnologies.ca/', preview: '/images/kerouac-technologies.webp' }
     ]
   },
   {
@@ -148,7 +152,9 @@ export const linkGroups = [
     title: 'Outils',
     links: [
       { icon: 'plugin', label: 'Bayan Accordion', note: 'Plugin d’accordéon chromatique', domain: 'kerouacproductions.studio', href: 'https://kerouacproductions.studio/plugins/bayan-accordion', preview: '/images/bayan-accordion.webp' },
-      { icon: 'tools', label: 'Outils gratuits', note: 'Workflow Mixbus, Lazy Music, thème Dark Studio', domain: 'kerouacproductions.studio/tools', href: 'https://kerouacproductions.studio/tools', preview: '/images/lazy-music.webp' }
+      { icon: 'tools', label: 'Mixbus 12 : workflow multipiste', note: 'Patches gratuits pour travailler sur plusieurs canaux à la fois', domain: 'kerouacproductions.studio/tools', href: 'https://kerouacproductions.studio/tools/mixbus-12-workflow-multipiste', preview: '/images/mixbus-workflow.webp' },
+      { icon: 'music', label: 'Lazy Music', note: 'Ta musique dans la barre Omarchy, gratuit', domain: 'kerouacproductions.studio/tools', href: 'https://kerouacproductions.studio/tools/lazy-music', preview: '/images/lazy-music.webp' },
+      { icon: 'tools', label: 'Mixbus 12 : thème Dark Studio', note: 'Thème sombre gratuit pour Mixbus', domain: 'kerouacproductions.studio/tools', href: 'https://kerouacproductions.studio/tools/mixbus-12-theme-sombre', preview: '/images/mixbus-dark-studio.webp' }
     ]
   }
 ]
