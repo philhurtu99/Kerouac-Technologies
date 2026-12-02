@@ -80,12 +80,6 @@ export const projects = [
     stack: ['WordPress', 'WooCommerce', 'SEO']
   },
   {
-    title: 'Courriels de prospection automatisés',
-    context: 'Projet personnel · outil interne',
-    image: '/images/email-automation.webp',
-    stack: ['Python', 'IA', 'Web scraping']
-  },
-  {
     title: 'Lazy Music - lecteur de musique autohebergé',
     context: 'Projet personnel · plugin Linux',
     image: '/images/lazy-music.webp',
